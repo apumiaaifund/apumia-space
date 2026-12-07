@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-space)](https://m8ven.ai/mcp/apumiaaifund/apumia-space?s=readme)
+
 # APUMIA — Deterministic Execution & Verification Suite
 
 [![CI Verification](https://github.com)](https://github.com)
